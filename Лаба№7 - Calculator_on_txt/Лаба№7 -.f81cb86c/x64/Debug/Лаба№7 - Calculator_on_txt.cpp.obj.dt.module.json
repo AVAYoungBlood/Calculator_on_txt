@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Лаба№7 -.f81cb86c\\x64\\Debug\\Лаба№7 - Calculator_on_txt.obj",
+            "outputs": [
+                "Лаба№7 -.f81cb86c\\x64\\Debug\\Лаба№7 - Calculator_on_txt.cpp.obj.dt.module.json",
+                "Лаба№7 -.f81cb86c\\x64\\Debug\\Лаба№7 - Calculator_on_txt.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
